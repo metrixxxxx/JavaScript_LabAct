@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kainin Motto FoodHub - Main Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Kainin Motto FoodHub</h1>
+    <img src="menuImages/fth.jpg" height="200" alt="Restaurant Banner">
+
+    <nav>
+        <a href="MainPage.html">Main Course</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h2>Abot langit ang sarap</h2>
+        <h1>TITIkman o TITIkim?</h1>
+
+        <p>
+            Welcome to Kainin Motto Foodhub, where every bite and sip is made to satisfy your cravings! Enjoy our refreshing and sweet drink selections like classic coke, cool and calming iced tea, and our creamy tropical mango milkshake that perfectly complements any meal. sulit Sarap!
+        </p>
+
+        
+    </div>
+
+    <div class="hero-image">
+        <img src="menuImages/max.jpg">
+    </div>
+
+</section>
+
+<section class="menu">
+
+    <h2>Main Course</h2>
+
+    <div class="item">
+        <span>Fried Chicken (₱350)</span>
+        <p>Chicken -- Crispy and savory chicken dish, cooked to satisfy your hearty cravings.</p>
+        <img src="menuImages/max.jpg" height="140" width="120" alt="">
+        <input type="number" id="chickenQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <span>Kare-Kare (₱420)</span>
+        <p>Kare-kare -- Filipino peanut-based stew with tender meat and vegetables in rich sauce.</p>
+        <img src="menuImages/kare kare.jpg" height="140" width="120" alt="">
+        <input type="number" id="karekareQty" min="0" value="0">
+    </div>
+
+    <div class="item">
+        <span>Sinigang (₱380)</span>
+        <p>Sinigang -- Tangy and savory sour soup with fresh meat and vegetables.</p>
+        <img src="menuImages/sinigabg.jpg" height="140" width="120" alt="">
+        <input type="number" id="sinigangQty" min="0" value="0">
+    </div>
+
+    <button id="orderBtn">Place Order</button>
+
+    <h3>Total: ₱<span id="totalMain">0</span></h3>
+
+</section>
+
+<!-- Senior Discount Modal -->
+<div id="seniorModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Senior Discount</h2>
+        <p>60 and above gets <strong>12% discount</strong> 🎉</p>
+        <input type="number" id="modalAge" placeholder="Enter your age" min="0">
+        <button id="modalConfirm">Check Discount</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

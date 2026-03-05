@@ -1,0 +1,266 @@
+
+/* ===== GLOBAL ===== */
+
+body {
+    font-family: "Segoe UI", sans-serif;
+
+    background: radial-gradient(circle at top,#1f1f1f,#0d0d0d);
+
+    color: white;
+    margin: 0;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    padding: 25px;
+    text-align: center;
+
+    background: #111;
+
+    border-bottom: 2px solid #ff8c00;
+}
+
+header h1 {
+    color: #ff8c00;
+    letter-spacing: 3px;
+}
+
+header img {
+    border-radius: 50%;
+    border: 2px solid #ff8c00;
+}
+
+/* NAVBAR */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 20px;
+
+    font-weight: 500;
+
+    position: relative;
+    padding-bottom: 6px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff8c00;
+}
+
+nav a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0%;
+    height: 2px;
+
+    background: #ff8c00;
+
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== HERO BANNER ===== */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1100px;
+    margin: 60px auto;
+
+    padding: 50px;
+
+    background: linear-gradient(135deg,#202020,#0f0f0f);
+
+    border-radius: 30px;
+
+    box-shadow: 0 0 40px rgba(255,140,0,0.08);
+}
+
+.hero-text h2 {
+    color: #ff8c00;
+    letter-spacing: 4px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+}
+
+.hero-text p {
+    opacity: 0.7;
+    max-width: 400px;
+}
+
+/* Hero Image */
+
+.hero-image img {
+    width: 320px;
+    height: 320px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid #ff8c00;
+
+    box-shadow: 0 0 35px rgba(255,140,0,0.25);
+}
+
+/* ===== MENU SECTION ===== */
+
+.menu {
+    max-width: 900px;
+
+    margin: 60px auto;
+
+    padding: 40px;
+
+    background: #181818;
+
+    border-radius: 30px;
+
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.menu h2 {
+    text-align: center;
+    color: #ff8c00;
+    margin-bottom: 40px;
+}
+
+/* FOOD CARDS */
+
+.item {
+    display: grid;
+    grid-template-columns: 140px 1fr 80px;
+
+    align-items: center;
+
+    background: #222;
+
+    padding: 18px;
+    margin-bottom: 22px;
+
+    border-radius: 18px;
+
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-4px);
+    background: #2a2a2a;
+}
+
+.item img {
+    width: 120px;
+    height: 100px;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+}
+
+input[type="number"] {
+    width: 60px;
+
+    padding: 8px;
+
+    text-align: center;
+
+    border-radius: 8px;
+
+    border: 1px solid #444;
+
+    background: black;
+    color: white;
+}
+
+/* BUTTON */
+
+button {
+    width: 100%;
+    padding: 15px;
+
+    margin-top: 30px;
+
+    background: linear-gradient(135deg,#ff8c00,#ff6a00);
+
+    border: none;
+    border-radius: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
+
+/* TOTAL TEXT */
+
+h3 {
+    text-align: center;
+    color: #ff8c00;
+}
+
+/* ===== MODAL ===== */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.85);
+
+    backdrop-filter: blur(10px);
+
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.modal-content {
+    background: #111;
+
+    padding: 40px;
+    width: 90%;
+    max-width: 400px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    border-top: 3px solid #ff8c00;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+
+    color: #ff8c00;
+}
+
+* {
+    box-sizing: border-box;
+}
+

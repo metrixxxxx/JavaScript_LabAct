@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive for mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
+    <title>Kainin Motto FoodHub - Drinks</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Kainin Motto FoodHub</h1>
+
+    <nav>
+        <a href="MainPage.html">Main Course</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+<section class="menu">
+
+    <h2>Drinks</h2>
+
+    <div class="item">
+        <span>Coke (₱80)</span>
+        <p>Coke -- A classic, refreshing carbonated drink that perfectly quenches your thirst.</p>
+        <input type="number" id="cokeQty" min="0" value="0">
+        <img src="menuImages/coke.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Iced Tea (₱90)</span>
+        <p>Iced Tea -- Cool and lightly sweetened tea drink, perfect for relaxing moments.</p>
+        <input type="number" id="teaQty" min="0" value="0">
+        <img src="menuImages/icetea.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Mango Shake (₱120)</span>
+        <p>Mango Milkshake -- Creamy and fruity shake made with ripe mango flavor.</p>
+        <input type="number" id="shakeQty" min="0" value="0">
+        <img src="menuImages/mshake.jpg" alt="">
+    </div>
+
+    <button id="orderDrk">Place Order</button>
+
+    <h3>Total: ₱<span id="totalDrinks">0</span></h3>
+
+</section>
+
+<!-- Senior Discount Modal -->
+<div id="seniorModal" class="modal">
+    <div class="modal-content">
+        <span class="closeDrk">&times;</span>
+        <h2>Senior Discount</h2>
+        <p>60 and above gets <strong>12% discount</strong> 🎉</p>
+        <input type="number" id="modalAge" placeholder="Enter your age" min="0">
+        <button id="modalConfirmDrk">Check Discount</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

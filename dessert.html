@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive for mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
+    <title>Kainin Motto FoodHub - Desserts</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Kainin Motto FoodHub</h1>
+
+    <nav>
+        <a href="MainPage.html">Main Course</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+<section class="menu">
+
+    <h2>Desserts</h2>
+
+    <div class="item">
+        <span>Leche Flan (₱150)</span>
+        <p>Leche Flan -- Smooth, rich, and creamy caramel custard dessert.</p>
+        <input type="number" id="flanQty" min="0" value="0">
+        <img src="menuImages/lFlan.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Halo-Halo (₱180)</span>
+        <p>Halo-halo -- A famous Filipino dessert mix with shaved ice, sweet beans, fruits, and milk.</p>
+        <input type="number" id="haloQty" min="0" value="0">
+        <img src="menuImages/hh.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Chocolate Cake (₱200)</span>
+        <p>Chocolate Cake -- Moist chocolate cake with deep, sweet chocolate goodness.</p>
+        <p></p>
+        <input type="number" id="cakeQty" min="0" value="0">
+        <img src="menuImages/cCake.jpg" alt="">
+    </div>
+
+    <button id="orderDsrt">Place Order</button>
+
+    <h3>Total: ₱<span id="totalDessert">0</span></h3>
+
+</section>
+
+<!-- Senior Discount Modal -->
+<div id="seniorModal" class="modal">
+    <div class="modal-content">
+        <span class="closeDsrt">&times;</span>
+        <h2>Senior Discount</h2>
+        <p>60 and above gets <strong>12% discount</strong> 🎉</p>
+        <input type="number" id="modalAge" placeholder="Enter your age" min="0">
+        <button id="modalConfirmDsrt">Check Discount</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
